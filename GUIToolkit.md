@@ -1,0 +1,4 @@
+	GUI toolkit {};
+
+	GUI::loop();
+
