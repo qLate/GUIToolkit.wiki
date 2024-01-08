@@ -1,4 +1,3 @@
-## Window : Component
 Window is the root of the component hierarchy. You can create multiple windows, but only one can be active at a time.
 
 <br>
