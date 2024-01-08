@@ -20,43 +20,6 @@ Abstract class that represents a component of the UI. It can be a window, a butt
 
 <br>
 
-## SubComponent : Component
-Abstract class that represents a component that can be added to another component. It can be a button, a text, an input field, etc.
-
-<br>
-
-```SubComponent(Component* parent, glm::vec2 size)```
-- **parent**: parent component
-- **size**: size of the component
-
-<br>
-
-```void setLocalPos(glm::vec2 pos)```  
-- **pos**: new position, relative to the parent
-
-<br>
-
-```void setAnchoredPos(glm::vec2 pos);```  
-- **pos**: new position, relative to anchors
-
-<br>
-
-```void setAnchors(glm::vec2 min, glm::vec2 max);```  
-- **min**: anchor min
-- **max**: anchor max
-
-<br>
-
-```void setPivot(glm::vec2 pivot);```  
-- **pivot**: new pivot
-
-<br>
-
-```	void setActive(bool isActive)```
-- **isActive**: new active state
-
-<br>
-
 ## Button : SubComponent
 Buttons can be clicked and have a callback event.
 
@@ -112,16 +75,3 @@ Text component is used to, well, display text.
 
 <br>
 
-## Window : Component
-Window is the root of the component hierarchy. You can create multiple windows, but only one can be active at a time.
-
-<br>
-
-```WindoW(const std::string& title, glm::vec2 size = {500, 500})```
-- **title**: title of the window
-- **size**: size of the window
-
-<br>
-
-```void switchFullscreen()```
-- switches between fullscreen and windowed mode
