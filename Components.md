@@ -1,5 +1,3 @@
-# Components
-
 ## Component
 Abstract class that represents a component of the UI. It can be a window, a button, a text, etc.  
 
