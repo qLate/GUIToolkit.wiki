@@ -30,5 +30,5 @@ Abstract class that represents a component that can be added to another componen
 
 <br>
 
-```	void setActive(bool isActive)```
+```void setActive(bool isActive)```
 - **isActive**: new active state
