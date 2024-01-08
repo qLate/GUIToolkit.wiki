@@ -1,4 +1,3 @@
-## SubComponent : Component
 Abstract class that represents a component that can be added to another component. It can be a button, a text, an input field, etc.
 
 <br>
